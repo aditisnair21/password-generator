@@ -27,12 +27,11 @@ if use_numbers:
 if use_symbols:
     characters += string.punctuation
 
-
 if characters == "":
-    print("Please select atleast one character type")
+    print("Please select at least one character type")
 else:
     password = "".join(secrets.choice(characters) for i in range(length))
-    print(password)
+    print("Your password:", password)
 
 
     types_used = use_letters + use_numbers + use_symbols
